@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#152B47">
+<title>Arcadia Idle</title>
+<script>
+/*
+ * A file of the game did not arrive: in the middle of a publication the page may come from one server and the file be
+ * asked of the other, which does not have it. Nothing of the game runs then, so this opens the page again, from the
+ * server, a little later each time (21 Dec 2026: players stayed at the loading screen until they reloaded by hand).
+ * main.ts clears the count once the game runs. Before the game's own files in the page, to see them fail.
+ */
+addEventListener('error', function (e) {
+  var el = e.target, u = el && (el.src || el.href);
+  if (!u || !/^(SCRIPT|LINK)$/.test(el.tagName) || el.rel === 'modulepreload' || !/\/assets\/.*\.(js|css)$/.test(u) || window.arcadiaRetry) return;
+  window.arcadiaRetry = 1;
+  var n = 0;
+  try { n = Number(sessionStorage.getItem('arcadia-retry')) || 0; sessionStorage.setItem('arcadia-retry', n + 1); sessionStorage.setItem('arcadia-updating', '1'); } catch (x) { n = 5; }
+  setTimeout(function () {
+    var a = new URL(location.href);
+    a.searchParams.set('fresh', Date.now().toString(36));
+    location.replace(a.href);
+  }, Math.min(30000, 2000 * Math.pow(1.6, n)));
+}, true);
+</script>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Arcadia">
+<style>#loading{z-index:10000;color:#fff;text-align:center;background:radial-gradient(120% 80% at 50% 30%,#1b3a5f,#0b1626 70%);place-content:center;justify-items:center;gap:18px;padding:24px;font-family:"Exo 2 Variable",system-ui,sans-serif;transition:opacity .35s;display:grid;position:fixed;inset:0}#loading[hidden]{display:none}#loading.out{opacity:0;pointer-events:none}#loading .loading-title{letter-spacing:.01em;text-shadow:0 3px #0a1422;font-size:40px;font-style:italic;font-weight:900;line-height:1}#loading .loading-title b{color:#ffc21f}#loading .loading-bar{background:#0a1422;border-radius:99px;width:min(220px,60vw);height:8px;overflow:hidden;box-shadow:0 0 0 1px #2a4466}#loading .loading-bar i{border-radius:inherit;background:linear-gradient(90deg,#ffc21f,#ffe48a);width:40%;height:100%;animation:1.1s ease-in-out infinite alternate loading-run;display:block}#loading .loading-text{color:#a9b8c8;min-height:20px;font-size:14px;font-weight:600}@keyframes loading-run{0%{transform:translate(-20%)}to{transform:translate(170%)}}#loading.steps .loading-bar i{transform-origin:0;will-change:transform;width:100%;transition:transform .4s ease-out;animation:none;position:relative;overflow:hidden;transform:scaleX(.04)}#loading.steps .loading-bar i:after{content:"";background:linear-gradient(90deg,#0000,#ffffff8c,#0000);animation:1.4s ease-in-out infinite loading-shine;position:absolute;inset:0;transform:translate(-100%)}@keyframes loading-shine{to{transform:translate(100%)}}#loading .loading-tip{color:#ffe48a;opacity:.85;max-width:min(300px,80vw);min-height:36px;font-size:13px;line-height:1.4}#loading .loading-tip:empty{visibility:hidden}#loading:not(.steps) .loading-tip{display:none}@media (prefers-reduced-motion:reduce){#loading .loading-bar i{opacity:.7;width:100%;animation:none}#loading.steps .loading-bar i:after{animation:none}}</style>
+  <script type="module" crossorigin src="/assets/index-Cdf6g_3P.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/icons-BuCAFlOI.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-DdBB-4Xk.js">
+  <link rel="modulepreload" crossorigin href="/assets/kept-BnquTMzi.js">
+  <link rel="modulepreload" crossorigin href="/assets/audio-D0yUcT_t.js">
+  <link rel="modulepreload" crossorigin href="/assets/data-CGT42vpw.js">
+  <link rel="modulepreload" crossorigin href="/assets/rift-zJciJc8o.js">
+  <link rel="modulepreload" crossorigin href="/assets/vip-BNWCdacC.js">
+  <link rel="modulepreload" crossorigin href="/assets/save-Cjg6RelZ.js">
+  <link rel="modulepreload" crossorigin href="/assets/market-DmmQI4hT.js">
+  <link rel="modulepreload" crossorigin href="/assets/lab-Cijumvsw.js">
+  <link rel="modulepreload" crossorigin href="/assets/hitch-Bg4F1kaZ.js">
+  <link rel="modulepreload" crossorigin href="/assets/api-BW-ZFQmV.js">
+  <link rel="modulepreload" crossorigin href="/assets/names-DESGlwDh.js">
+  <link rel="modulepreload" crossorigin href="/assets/state-BXiCSILf.js">
+  <link rel="modulepreload" crossorigin href="/assets/rig-C1SOPD-q.js">
+  <link rel="modulepreload" crossorigin href="/assets/skin-DdVuKKEm.js">
+  <link rel="modulepreload" crossorigin href="/assets/cosmetics-Cv7E5Gkw.js">
+  <link rel="modulepreload" crossorigin href="/assets/quality-BNrt-_W0.js">
+  <link rel="modulepreload" crossorigin href="/assets/jsxRuntime-BPVil4Va.js">
+  <link rel="modulepreload" crossorigin href="/assets/components-DowPnXyw.js">
+  <link rel="modulepreload" crossorigin href="/assets/name-pl93qGq5.js">
+  <link rel="modulepreload" crossorigin href="/assets/inapp-dR49peo8.js">
+  <link rel="modulepreload" crossorigin href="/assets/push-DJi_Nq4v.js">
+  <link rel="modulepreload" crossorigin href="/assets/email-typo-CIJktog5.js">
+  <link rel="modulepreload" crossorigin href="/assets/moment-DqcAU9Ha.js">
+  <link rel="modulepreload" crossorigin href="/assets/pass-core-YCV8kMUC.js">
+  <link rel="modulepreload" crossorigin href="/assets/trophy-IVPu2pNN.js">
+  <link rel="modulepreload" crossorigin href="/assets/arena-SGSXiaMH.js">
+  <link rel="modulepreload" crossorigin href="/assets/compat-BKEou1ri.js">
+  <link rel="modulepreload" crossorigin href="/assets/ranking-DBwM6aKr.js">
+  <link rel="modulepreload" crossorigin href="/assets/common-C6RGDUzM.js">
+  <link rel="modulepreload" crossorigin href="/assets/renew-DR-AKLA7.js">
+  <link rel="modulepreload" crossorigin href="/assets/arena-Beqd_MQx.js">
+  <link rel="modulepreload" crossorigin href="/assets/chests-CTi9C6Dw.js">
+  <link rel="modulepreload" crossorigin href="/assets/crown-D-W0UdMi.js">
+  <link rel="modulepreload" crossorigin href="/assets/dive-CD_5UGpP.js">
+  <link rel="modulepreload" crossorigin href="/assets/leave-dive-D4H-JLs5.js">
+  <link rel="modulepreload" crossorigin href="/assets/live-mw60C0BK.js">
+  <link rel="modulepreload" crossorigin href="/assets/purchased--Ch6dWSO.js">
+  <link rel="stylesheet" crossorigin href="/assets/ranking-DjncKUnF.css">
+  <link rel="stylesheet" crossorigin href="/assets/arena-Z8PvdXxG.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-BT12N2iv.css">
+<link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+<body>
+<div id="loading" role="status" aria-live="polite">
+  <div class="loading-title">Arcadia <b>Idle</b></div>
+  <div class="loading-bar" aria-hidden="true"><i></i></div>
+  <div class="loading-text"></div>
+  <div class="loading-tip"></div>
+</div>
+<script>
+/* Someone who is not signed in goes straight to the sign-in screen: the loading screen is for a game that is opening. */
+/* Reloaded by itself because a new version went live (src/update.ts): the screen says so, signed in or not. */
+try {
+  var L = document.getElementById('loading');
+  if (sessionStorage.getItem('arcadia-updating')) {
+    var l = (localStorage.getItem('arcadia-lang') || navigator.language || 'en').slice(0, 2).toLowerCase();
+    L.querySelector('.loading-text').textContent = l === 'pt' ? 'Atualizando versão…' : l === 'es' ? 'Actualizando versión…' : 'Updating to the new version…';
+  } else if (!localStorage.getItem('arcadia.in')) L.hidden = true;
+  else {
+    /* A game that opens: the bar shows its progress from the first frame (src/ui/loading.ts takes it from here). */
+    var g = (localStorage.getItem('arcadia-lang') || navigator.language || 'en').slice(0, 2).toLowerCase();
+    L.className = 'steps';
+    L.querySelector('.loading-text').textContent = g === 'pt' ? 'Abrindo o portal…' : g === 'es' ? 'Abriendo el portal…' : 'Opening the portal…';
+  }
+} catch (e) {}
+</script>
+<main id="app" hidden>
+  <div id="stage"></div>
+  <div id="hud"></div>
+</main>
+<div id="auth" class="auth-wrap" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+</body>
+</html>

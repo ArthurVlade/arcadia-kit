@@ -1,0 +1,9 @@
+11:42:07 bot start tab=26dcb8db7fd05b65c8835166 loop=1 wait=60
+11:42:09 state rev=15159 area=20 coins=10093694 tamerXp=182902 squadP=115956 need=53899 ropes=[86,166,0] squad=[271,196,292] training=[791,377] auto=True gate=False bossRoom=False
+11:42:10 act {"count":1,"id":271,"type":"use_drops","kind":0} -> http=200 err= rev=15160
+11:42:12 act {"count":10,"type":"buy_ropes","kind":2} -> http=422 err=tamer_level rev=15161
+11:42:12 rope tier 2 needs a higher tamer level
+11:42:12 upgrades capped: used=216 cap=35 (tamer level too low)
+11:42:12 hold advance: P=115956 need=53899 auto=True byMap=True heldAt=78225
+11:42:12 loop 0 done errs=0 rev=15160 P=115956 need=53899 area=20
+11:42:12 bot end

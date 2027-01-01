@@ -1,0 +1,1 @@
+import{x as e}from"./kept-C0qrtFuK.js";var t=e(!1),n=e(!1);function r(){n.value=!0,t.value=!0}function i(){let e=n.value;return n.value=!1,e}function a(){t.value=!1,n.value=!1}export{i,a as n,r,t};

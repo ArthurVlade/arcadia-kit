@@ -1,0 +1,1 @@
+import{dt as e,pt as t,vt as n}from"./arena-Bkv1jamj.js";import{v as r}from"./kept-C0qrtFuK.js";var i=i=>t(i)?r(`Floor {f} · Guardian`,{f:e(i)}):r(`Floor {f} · wave {w}/{n}`,{f:e(i),w:n(i),n:10});export{i as t};

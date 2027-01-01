@@ -1,0 +1,12 @@
+07:18:46 sign-in ok email=Harismian21@gmail.com tab=aad6793f8b4b1c5281076b6a
+07:18:46 [_test_pv] bot start tab=aad6793f8b4b1c5281076b6a loop=1 wait=5
+07:18:48 [_test_pv] state rev=46849 area=26 coins=12755902 tamerXp=1211999 squadP=241974 need=91686 ropes=[286,338,9] squad=[1185,1431,1101] training=[3030,2900] auto=True gate=False bossRoom=False tamerLevel=27
+07:18:49 [_test_pv] act {"count":1,"id":1101,"type":"use_drops","kind":0} -> http=200 err= rev=46850
+07:18:50 [_test_pv] evolve from stage 0 capped: 86 already above
+07:18:50 [_test_pv] evolve from stage 1 capped: 34 already above
+07:18:50 [_test_pv] act {"id":"nest","type":"upgrade"} -> http=200 err= rev=46851
+07:18:52 [_test_pv] act {"ids":[2267,2997],"type":"train"} -> http=200 err= rev=46852
+07:18:52 [_test_pv] train slots=[2267,2997] candidates=[2267:T1:S1:L15 2997:T1:S1:L15 3030:T1:S1:L15 2900:T1:S1:L15 1405:T1:S1:L26 2080:T1:S1:L38]
+07:18:52 [_test_pv] hold advance: P=241974 need=91686 auto=True byMap=True heldAt=226276
+07:18:52 [_test_pv] loop 0 done errs=0 rev=46852 P=241974 need=91686 area=26
+07:18:53 [_test_pv] bot end

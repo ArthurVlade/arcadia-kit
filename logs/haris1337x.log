@@ -1,0 +1,81 @@
+21:27:37 sign-in ok email=haris1337x@gmail.com tab=eae8fa81f90a2b5f8a6f9d43
+21:27:37 [haris1337x] bot start tab=eae8fa81f90a2b5f8a6f9d43 loop=1 wait=5
+21:27:38 [haris1337x] state rev=7074 area=24 coins=625486 tamerXp=111323 squadP=72806 need=75428 ropes=[18,119,0] squad=[25,67,72] training=[206,64] auto=True gate=False bossRoom=False tamerLevel=14
+21:27:39 [haris1337x] act {"count":1,"id":72,"type":"use_drops","kind":0} -> http=409 err=other_tab rev=
+21:27:40 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:27:42 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:27:43 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=
+21:41:31 sign-in ok email=haris1337x@gmail.com tab=cd739db21314a15769dba960
+21:41:31 [haris1337x] bot start tab=cd739db21314a15769dba960 loop=1 wait=5
+21:41:33 [haris1337x] sync conflict http=409 other_tab (tab superseded by another session)
+21:41:33 [haris1337x] state rev= area= coins= tamerXp=0 squadP=0 need=1176 ropes=[,,] squad=[] training=[] auto= gate= bossRoom= tamerLevel=1
+21:41:34 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:41:35 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:41:36 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=
+21:44:04 sign-in ok email=haris1337x@gmail.com tab=38677afd0c3360630a19d9dd
+21:44:04 [haris1337x] bot start tab=38677afd0c3360630a19d9dd loop=1 wait=10
+21:44:06 [haris1337x] state rev=7178 area=24 coins=676936 tamerXp=111861 squadP=72806 need=75428 ropes=[15,119,0] squad=[25,67,72] training=[206,64] auto=True gate=False bossRoom=False tamerLevel=14
+21:44:07 [haris1337x] act {"count":1,"id":72,"type":"use_drops","kind":0} -> http=200 err= rev=7179
+21:44:08 [haris1337x] evolve from stage 0 capped: 56 already above
+21:44:08 [haris1337x] evolve from stage 1 capped: 10 already above
+21:44:09 [haris1337x] act {"count":10,"type":"buy_ropes","kind":2} -> http=422 err=tamer_level rev=7180
+21:44:09 [haris1337x] rope tier 2 needs a higher tamer level
+21:44:09 [haris1337x] upgrades capped: used=105 cap=34 (tamer level too low)
+21:44:09 [haris1337x] hold advance: P=72806 need=75428 auto=True byMap=False heldAt=0
+21:44:09 [haris1337x] loop 0 done errs=0 rev=7179 P=72806 need=75428 area=24
+21:44:09 [haris1337x] bot end
+21:45:47 sign-in ok email=haris1337x@gmail.com tab=c0de7833538c5ae67cc2a7f5
+21:45:47 [haris1337x] bot start tab=c0de7833538c5ae67cc2a7f5 loop=1 wait=10
+21:45:49 [haris1337x] state rev=7193 area=24 coins=680150 tamerXp=111953 squadP=72806 need=75428 ropes=[14,118,0] squad=[25,67,72] training=[206,64] auto=True gate=False bossRoom=False tamerLevel=14
+21:45:50 [haris1337x] act {"count":1,"id":72,"type":"use_drops","kind":0} -> http=200 err= rev=7194
+21:45:51 [haris1337x] evolve from stage 0 capped: 56 already above
+21:45:51 [haris1337x] evolve from stage 1 capped: 10 already above
+21:45:51 [haris1337x] act {"count":10,"type":"buy_ropes","kind":2} -> http=422 err=tamer_level rev=7195
+21:45:51 [haris1337x] rope tier 2 needs a higher tamer level
+21:45:51 [haris1337x] upgrades capped: used=105 cap=34 (tamer level too low)
+21:45:52 [haris1337x] hold advance: P=72806 need=75428 auto=True byMap=False heldAt=0
+21:45:52 [haris1337x] loop 0 done errs=0 rev=7194 P=72806 need=75428 area=24
+21:45:52 [haris1337x] bot end
+21:47:20 sign-in ok email=haris1337x@gmail.com tab=ea84179bf4c0b659da7edd41
+21:47:20 [haris1337x] bot start tab=ea84179bf4c0b659da7edd41 loop=1 wait=10
+21:47:22 [haris1337x] sync conflict http=409 other_tab (tab superseded by another session)
+21:47:23 [haris1337x] state rev= area= coins= tamerXp=0 squadP=0 need=1176 ropes=[,,] squad=[] training=[] auto= gate= bossRoom= tamerLevel=1
+21:47:24 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:47:24 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:47:25 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=
+21:48:41 sign-in ok email=haris1337x@gmail.com tab=dfbaefb5b9fc952430d1a676
+21:48:41 [haris1337x] bot start tab=dfbaefb5b9fc952430d1a676 loop=1 wait=10
+21:48:51 [haris1337x] state rev=8655 area=24 coins=1355852 tamerXp=125536 squadP=76793 need=75428 ropes=[29,177,0] squad=[12,65,63] training=[171,165] auto=True gate=False bossRoom=False tamerLevel=14
+21:48:52 [haris1337x] act {"count":1,"id":63,"type":"use_drops","kind":0} -> http=200 err= rev=8656
+21:48:53 [haris1337x] act {"count":1,"id":63,"type":"use_drops","kind":1} -> http=200 err= rev=8657
+21:48:53 [haris1337x] evolve from stage 0 capped: 61 already above
+21:48:53 [haris1337x] evolve from stage 1 capped: 13 already above
+21:48:54 [haris1337x] act {"count":10,"type":"buy_ropes","kind":2} -> http=422 err=tamer_level rev=8658
+21:48:54 [haris1337x] rope tier 2 needs a higher tamer level
+21:48:54 [haris1337x] upgrades capped: used=93 cap=34 (tamer level too low)
+21:48:54 [haris1337x] hold advance: P=78225 need=75428 auto=True byMap=False heldAt=0
+21:48:54 [haris1337x] loop 0 done errs=0 rev=8657 P=78225 need=75428 area=24
+21:48:54 [haris1337x] bot end
+21:50:02 sign-in ok email=haris1337x@gmail.com tab=92749455629df102cba76f96
+21:50:02 [haris1337x] bot start tab=92749455629df102cba76f96 loop=2 wait=6
+21:50:04 [haris1337x] sync conflict http=409 other_tab (tab superseded by another session)
+21:50:05 [haris1337x] state rev= area= coins= tamerXp=0 squadP=0 need=1176 ropes=[,,] squad=[] training=[] auto= gate= bossRoom= tamerLevel=1
+21:50:06 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:50:07 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:50:08 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=
+21:52:23 sign-in ok email=haris1337x@gmail.com tab=dac95647db483d5dec9f3f62
+21:52:23 [haris1337x] bot start tab=dac95647db483d5dec9f3f62 loop=2 wait=6
+21:52:26 [haris1337x] state rev=8688 area=24 coins=1368186 tamerXp=125788 squadP=78225 need=75428 ropes=[24,175,0] squad=[12,65,63] training=[171,165,269] auto=True gate=False bossRoom=False tamerLevel=14
+21:52:26 [haris1337x] act {"count":1,"id":63,"type":"use_drops","kind":0} -> http=409 err=other_tab rev=
+21:52:27 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:52:28 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:52:30 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=
+21:56:14 sign-in ok email=haris1337x@gmail.com tab=380f4412114d7f804e12c71f
+21:56:14 [haris1337x] bot start tab=380f4412114d7f804e12c71f loop=3 wait=5
+21:56:15 [haris1337x] sync conflict http=409 other_tab (tab superseded by another session)
+21:56:17 [haris1337x] re-claim sync http=409
+21:56:17 [haris1337x] state rev=7227 area=24 coins=691168 tamerXp=112247 squadP=72806 need=75428 ropes=[10,118,0] squad=[25,67,72] training=[206,64] auto=True gate=False bossRoom=False tamerLevel=14
+21:56:17 [haris1337x] act {"count":1,"id":72,"type":"use_drops","kind":0} -> http=409 err=other_tab rev=
+21:56:18 [haris1337x] act {"type":"open_chests"} -> http=409 err=other_tab rev=
+21:56:19 [haris1337x] act {"type":"hunt_rules","rules":{"ropeBy":[0,0,0,0,0,1,10,10,10],"keepPerSpecies":0,"newSpecies":true,"ropeEth":10,"releaseBelow":4}} -> http=409 err=other_tab rev=
+21:56:21 [haris1337x] act {"on":true,"type":"auto_advance"} -> http=409 err=other_tab rev=

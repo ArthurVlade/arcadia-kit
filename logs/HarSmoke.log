@@ -1,0 +1,9 @@
+14:59:46 [HarSmoke] bot start tab=78b83b46ef4051f87eb6f621 loop=1 wait=5
+14:59:48 [HarSmoke] state rev=17025 area=9 coins=4322837 tamerXp=285032 squadP=122850 need=11135 ropes=[90,116,18] squad=[271,196,844] training=[790,702] auto=True gate=False bossRoom=False tamerLevel=17
+14:59:48 [HarSmoke] evolve from stage 0 capped: 63 already above
+14:59:48 [HarSmoke] evolve from stage 1 capped: 25 already above
+14:59:48 [HarSmoke] upgrades capped: used=228 cap=37 (tamer level too low)
+14:59:48 [HarSmoke] train slots=[790,702] candidates=[897:T1:S1:L1 639:T1:S3:L30 799:T1:S3:L34 377:T1:S3:L38 574:T2:S1:L1 830:T2:S1:L1]
+14:59:48 [HarSmoke] hold advance: P=122850 need=11135 auto=True byMap=True heldAt=122850
+14:59:48 [HarSmoke] loop 0 done errs=0 rev=17025 P=122850 need=11135 area=9
+14:59:48 [HarSmoke] bot end

@@ -1,0 +1,1 @@
+var e={id:1,start:Date.UTC(2026,11,22),end:Date.UTC(2027,1,1),product:`pass_s1`,name:`Season Pass Premium`,usd:4.99,brl:24.9},t=e=>Math.min(40,Math.floor(e/400)),n=(e,n)=>n<t(e.pts)||e.f.includes(n)||e.p.includes(n),r=e=>{if(!e)return!1;for(let t=0;t<40;t++)if(n(e,t)&&(!e.f.includes(t)||e.prem&&!e.p.includes(t)))return!0;return!1};export{r as i,t as n,n as r,e as t};

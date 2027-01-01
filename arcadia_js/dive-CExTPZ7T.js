@@ -1,0 +1,1 @@
+import{at as e,ft as t,m as n,st as r}from"./i18n-IHbReQl5.js";var i=i=>r(i)?n(`Floor {f} · Guardian`,{f:e(i)}):n(`Floor {f} · wave {w}/{n}`,{f:e(i),w:t(i),n:10});export{i as t};
